@@ -3,7 +3,7 @@
   "version": "1.1.0",
   "publicUrl": "",
   "apiBaseUrl": "",
-  "tunnelStatus": "starting",
-  "updatedAt": "2026-11-22T23:00:14.649Z",
-  "message": "Iniciando FileHub e Cloudflare Tunnel"
+  "tunnelStatus": "reconnecting",
+  "updatedAt": "2026-11-22T23:00:27.317Z",
+  "message": "Tunnel desconectado; tentando reconectar"
 }

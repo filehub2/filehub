@@ -1,9 +1,9 @@
 {
   "app": "FileHub",
   "version": "1.1.0",
-  "publicUrl": "https://joseph-marker-linux-fur.trycloudflare.com",
-  "apiBaseUrl": "https://joseph-marker-linux-fur.trycloudflare.com",
-  "tunnelStatus": "online",
-  "updatedAt": "2026-12-11T04:00:27.399Z",
-  "message": "Cloudflare Tunnel conectado"
+  "publicUrl": "",
+  "apiBaseUrl": "",
+  "tunnelStatus": "stopped",
+  "updatedAt": "2026-12-21T23:36:51.487Z",
+  "message": "FileHub parado"
 }

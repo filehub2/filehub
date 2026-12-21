@@ -1,9 +1,9 @@
 {
   "app": "FileHub",
   "version": "1.1.0",
-  "publicUrl": "",
-  "apiBaseUrl": "",
-  "tunnelStatus": "starting",
-  "updatedAt": "2026-12-21T23:59:20.799Z",
-  "message": "Iniciando FileHub e Cloudflare Tunnel"
+  "publicUrl": "https://ada-already-technological-ampland.trycloudflare.com",
+  "apiBaseUrl": "https://ada-already-technological-ampland.trycloudflare.com",
+  "tunnelStatus": "online",
+  "updatedAt": "2026-12-21T23:59:32.467Z",
+  "message": "Cloudflare Tunnel conectado"
 }

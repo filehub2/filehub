@@ -1,9 +1,9 @@
 {
   "app": "FileHub",
   "version": "1.1.0",
-  "publicUrl": "",
-  "apiBaseUrl": "",
-  "tunnelStatus": "starting",
-  "updatedAt": "2026-12-22T17:00:13.841Z",
-  "message": "Iniciando FileHub e Cloudflare Tunnel"
+  "publicUrl": "https://redhead-johnston-listprice-nasa.trycloudflare.com",
+  "apiBaseUrl": "https://redhead-johnston-listprice-nasa.trycloudflare.com",
+  "tunnelStatus": "online",
+  "updatedAt": "2026-12-22T17:00:31.525Z",
+  "message": "Cloudflare Tunnel conectado"
 }

@@ -1,9 +1,9 @@
 {
   "app": "FileHub",
   "version": "1.1.0",
-  "publicUrl": "https://circle-broker-comp-ruby.trycloudflare.com/filehub",
-  "apiBaseUrl": "https://circle-broker-comp-ruby.trycloudflare.com/filehub",
+  "publicUrl": "https://reactions-describe-steve-judgment.trycloudflare.com/filehub",
+  "apiBaseUrl": "https://reactions-describe-steve-judgment.trycloudflare.com/filehub",
   "tunnelStatus": "online",
-  "updatedAt": "2026-12-23T23:29:18.371645Z",
+  "updatedAt": "2026-12-23T23:32:45.481196Z",
   "message": "Cloudflare Tunnel conectado (compartilhado com PartyBlox)"
 }
